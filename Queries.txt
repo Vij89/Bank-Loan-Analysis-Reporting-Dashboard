@@ -1,0 +1,13 @@
+01_Data_Exploration.sql
+02_Data_Cleaning.sql
+03_Total_Loan_Applications.sql
+04_Funded_Amount_Analysis.sql
+05_Amount_Received_Analysis.sql
+06_Good_Bad_Loan_Analysis.sql
+07_Loan_Status_Analysis.sql
+08_Interest_Rate_Analysis.sql
+09_DTI_Analysis.sql
+10_Monthly_Loan_Trends.sql
+11_State_Wise_Loan_Analysis.sql
+12_Term_Wise_Loan_Analysis.sql
+13_Advanced_SQL_Analysis.sql
